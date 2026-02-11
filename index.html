@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hambalyo Boqorada Hiyaam 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #ff4d6d;
+            --gold: #ffb703;
+            --dark-pink: #c9184a;
+        }
+
+        body {
+            margin: 0; padding: 0;
+            background: radial-gradient(circle, #1a0505, #000000);
+            color: white; font-family: 'Poppins', sans-serif;
+            overflow-x: hidden; text-align: center;
+        }
+
+        .queen-name {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(3.5rem, 10vw, 5.5rem);
+            color: var(--gold); text-shadow: 0 0 20px var(--primary-color);
+            margin: 10px 0; animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+
+        /* Initial Section */
+        .container { padding: 40px 15px; }
+        #countdown {
+            background: rgba(255, 255, 255, 0.1); display: inline-flex;
+            gap: 20px; padding: 20px; border-radius: 15px; margin-top: 20px;
+            border: 1px solid var(--gold);
+        }
+        .time-box { font-size: 1.5rem; color: var(--gold); }
+        .time-box span { display: block; font-size: 0.8rem; color: white; }
+
+        .gallery {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 25px; max-width: 1100px; margin: 40px auto;
+        }
+        .photo-frame {
+            background: white; padding: 10px; border-radius: 5px;
+            transform: rotate(-2deg); transition: 0.4s; box-shadow: 0 15px 25px rgba(0,0,0,0.7);
+        }
+        .photo-frame:nth-child(even) { transform: rotate(2deg); }
+        .photo-frame img { width: 100%; height: 250px; object-fit: cover; }
+
+        .message-box {
+            background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(15px);
+            max-width: 850px; margin: 60px auto; padding: 45px;
+            border-radius: 50px 0 50px 0; border-left: 5px solid var(--primary-color);
+            border-right: 5px solid var(--gold); line-height: 1.9; font-size: 1.25rem;
+        }
+
+        /* Cake & Surprise Section */
+        .cake-container { display: none; margin: 50px auto; cursor: pointer; }
+        .cake-icon { font-size: 100px; filter: drop-shadow(0 0 15px var(--gold)); }
+
+        .gift-btn {
+            display: none; background: linear-gradient(45deg, var(--primary-color), var(--gold));
+            border: none; padding: 18px 45px; color: white; font-size: 1.5rem;
+            border-radius: 50px; cursor: pointer; box-shadow: 0 0 20px var(--primary-color);
+            margin: 30px 0; font-weight: bold;
+        }
+
+        #surprise-section { display: none; animation: fadeIn 2s; padding-bottom: 50px; }
+        .video-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px; max-width: 1000px; margin: 40px auto;
+        }
+        .video-card { background: #fff; padding: 10px; border-radius: 15px; }
+        video { width: 100%; height: 400px; object-fit: cover; border-radius: 10px; }
+
+        .short-msg { font-family: 'Great Vibes', cursive; font-size: 3rem; color: var(--gold); margin-top: 20px; }
+        .last-caption { font-size: 1.4rem; color: #ffb3c1; font-style: italic; margin-top: 20px; }
+
+        /* Effects */
+        .heart { position: fixed; top: -10%; font-size: 24px; animation: fall linear forwards; z-index: 999; }
+        @keyframes fall { to { transform: translateY(110vh) rotate(360deg); opacity: 0; } }
+        #yt-wrapper { position: absolute; left: -9999px; }
+        .flower-bearer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+    font-size: 80px; /* Cabbirka character-ka */
+    animation: bounceUpDown 2s infinite ease-in-out;
+}
+
+.flower-bearer span {
+    font-size: 50px;
+    margin-top: -40px;
+    margin-left: 50px;
+}
+
+@keyframes bounceUpDown {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+    </style>
+</head>
+<body onclick="startAll()">
+
+   <video id="bgMusic" loop style="display:none;">
+    <source src="heesta.mp4" type="video/mp4">
+</video>
+
+    <div class="container">
+        <h1 class="queen-name"> happy birthday Hiyaam 👑</h1>
+
+        <div id="initial-content">
+            <div id="countdown">
+                <div class="time-box"><div id="days">00</div><span>Maalmood</span></div>
+                <div class="time-box"><div id="hours">00</div><span>Saacadood</span></div>
+                <div class="time-box"><div id="mins">00</div><span>Daqiiqo</span></div>
+                <div class="time-box"><div id="secs">00</div><span>Ilbiriqsi</span></div>
+            </div>
+
+            <div class="gallery">
+                <div class="photo-frame"><img src="iyo.jpeg"><p style="color:black">Noloshayda</p></div>
+                <div class="photo-frame"><img src="xaskeyga.jpeg"><p style="color:black">Indhahayga</p></div>
+                <div class="photo-frame"><img src="hhhhhhhh.jpeg"><p style="color:black">Dhiigayga</p></div>
+                <div class="photo-frame"><img src="kan.jpeg"><p style="color:black">Mustaqbalkayga</p></div>
+            </div>
+
+            <div class="message-box">
+                <h2 style="color: var(--gold); font-family: 'Great Vibes'; font-size: 2.5rem;">Hambalyo saxib: 12/02/2005</h2>
+                <p>
+                   Hambalyo Saaxiib Hiyaam 🥳🫶
+
+Maanta waa maalin gaar ah, waayo waa maalintii aad dunida timid adigoo la yimid farxad iyo iftiin. Waxaan kuu rajaynayaa nolol barwaaqo ah, farxad aan dhammaad lahayn iyo guulo joogto ah oo ku weheliyay sannadkan cusub iyo kuwa ka dambeeyaba.
+Runtii maanta waxay ii tahay maalin ka duwan kuwii hore, maadaama ay tahay dhalashadii iigu horreysay ee aan agtaada joogo, indhahayguna si toos ah u arkayaan dhoolla-caddeyntaada quruxda badan. Sannadkii hore waxaan kuugu hambalyeynayay meel fog, balse sannadkan waxaan nasiib u yeeshay inaan kula joogo oo aan kula wadaago farxadda maalintan qiimaha leh.
+Hambalyo saaxiibteyda qaaliga ah ❤️
+Sannadkan ha kuu noqdo mid barako, khayr iyo horumar leh. Aad ayaan ugu faraxsanahay saaxiibtinimada aynu wadaagno iyo xusuusaha quruxda badan ee aynu isla leenahay.
+
+Dhalasho wacan saaxiib hiyaam 🫀💞
+
+                </p>
+            </div>
+        </div>
+
+        <div class="cake-container" id="cakeSection" onclick="blowCandle()">
+            <div class="cake-icon">🎂</div>
+            <p style="color: var(--gold); font-weight: bold;">Taabo Cake-ga si aad u afuufto shumaca! ✨</p>
+        </div>
+
+        <button class="gift-btn" id="giftBtn" onclick="showSurprise()">🎁 Fura Hadiyaddaada Hiyaam</button>
+
+        <div id="surprise-section">
+            <h2 class="short-msg">Hambalyo hiam 🎉</h2>
+            
+            <div class="video-grid">
+                <div class="video-card"><video controls><source src="suldamadeyda 2.mp4" type="video/mp4"></video></div>
+                <div class="video-card"><video controls><source src="xajiyo.mp4" type="video/mp4"></video></div>
+                <div class="video-card"><video controls><source src="amiradeyda.mp4" type="video/mp4"></video></div>
+                <div class="video-card"><video controls><source src="suldamadeyda.mp4" type="video/mp4"></video></div>
+            </div>
+            <div class="flower-bearer">
+    🧸 <span>🌹</span>
+    <p style="font-size: 1.2rem; color: var(--gold); font-family: 'Poppins';">Ubaxani waa hadiyaddaada saxiib</p>
+</div>
+
+            <p class="last-caption">"Waligaa boqorad u ahow .  Hiyaam ❤️"</p>
+        </div>
+    </div>
+
+    <script>
+        // KAN GELI
+function startAll() {
+    const music = document.getElementById("bgMusic");
+    music.play();
+}
+        // Taariikhda Target-ka (U badal Feb 12 marka aad diyaar tahay)
+        const targetDate = new Date("Feb 12, 2026 00:00:00").getTime();
+
+        const timer = setInterval(() => {
+            const now = new Date().getTime();
+            const diff = targetDate - now;
+
+            if (diff <= 0) {
+                clearInterval(timer);
+                document.getElementById("initial-content").style.display = "none";
+                document.getElementById("cakeSection").style.display = "block";
+            } else {
+                document.getElementById("days").innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
+                document.getElementById("hours").innerText = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                document.getElementById("mins").innerText = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                document.getElementById("secs").innerText = Math.floor((diff % (1000 * 60)) / 1000);
+            }
+        }, 1000);
+
+        function blowCandle() {
+            document.getElementById("cakeSection").style.display = "none";
+            document.getElementById("giftBtn").style.display = "inline-block";
+        }
+
+        function showSurprise() {
+            document.getElementById("giftBtn").style.display = "none";
+            document.getElementById("surprise-section").style.display = "block";
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = ["❤️", "💖", "✨", "👑"][Math.floor(Math.random() * 4)];
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = Math.random() * 3 + 2 + "s";
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 5000);
+        }
+        setInterval(createHeart, 400);
+    </script>
+</body>
+</html>
